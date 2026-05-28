@@ -1,0 +1,13 @@
+{
+  "name": "nrl-intel",
+  "version": "6.0.0",
+  "type": "module",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.21.0",
+    "twitter-api-v2": "^1.18.2",
+    "cheerio": "^1.0.0",
+    "node-cron": "^3.0.3"
+  },
+  "engines": { "node": ">=18" }
+}
